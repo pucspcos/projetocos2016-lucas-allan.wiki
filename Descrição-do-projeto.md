@@ -1,0 +1,4 @@
+O tema escolhido foi o 2 onde desenvolveremos uma narrativa pelo programa twine.
+
+
+O conto escolhido será uma continuação de um criado para a matéria de narrativa. Nesta história apresentamos Caique, um adolescente com problemas sociais que em uma viajem em família para a casa de praia reencontra um velho amigo e com ele desenvolve um romance descobrindo sua sexualidade. Adaptaremos isso no nosso projeto fazendo o jogador tomar decisões pelo Caique, onde volta de sua viagem para sua mesma rotina estando diferente, tendo que tomar decisões sobre revelar a seus pais, como se portar na escola e diferentes opções para seu futuro.
